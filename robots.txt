@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://didwindy.github.io/quickview-site/sitemap.xml
